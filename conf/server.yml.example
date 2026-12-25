@@ -1,0 +1,23 @@
+# Canonical ntfy server configuration.
+# Copy to site-conf/<site>/server.yml with admin/site-profile.sh and customize there.
+
+# Public URL used in message action links. Leave empty to let ntfy infer it.
+base-url: ""
+
+# Package defaults use port 80. deploy.sh can add a port-8080 systemd drop-in.
+listen-http: ":80"
+
+# Package-managed state and cache locations.
+cache-file: "/var/cache/ntfy/cache.db"
+cache-duration: "12h"
+auth-file: "/var/lib/ntfy/user.db"
+attachment-cache-dir: "/var/cache/ntfy/attachments"
+attachment-total-size-limit: "5G"
+
+# Site profiles should make an explicit choice for their threat model.
+auth-default-access: "read-write"
+
+# Keep visitor limits bounded on public installations.
+visitor-request-limit-burst: 60
+visitor-request-limit-replenish: "10s"
+visitor-message-daily-limit: 100

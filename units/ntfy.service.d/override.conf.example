@@ -1,0 +1,5 @@
+# Install as /etc/systemd/system/ntfy.service.d/override.conf when port 80 is occupied.
+# Run systemctl daemon-reload && systemctl restart ntfy after installing this file.
+[Service]
+ExecStart=
+ExecStart=/usr/bin/ntfy serve --listen-http :8080

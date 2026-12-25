@@ -1,0 +1,10 @@
+.agents/
+AGENTS.md
+.zed/
+admin/dependencies.sh
+STANDARDS-QUEUE.md
+.ruff_cache/
+__pycache__/
+*.py[cod]
+site-conf/*
+!site-conf/.gitkeep
